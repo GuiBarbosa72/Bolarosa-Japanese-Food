@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Katibeh&family=Shippori+Mincho:wght@600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Katibeh', serif;
+  font-size: 18px;
+  color: #222;
+  background-color: #f8e8c8;
+  line-height: 1.6;
+}
+
+.header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 82px;
+  background-color: #e7d2a6;
+}
+
+.logo {
+  position: absolute;
+  left: 40px;
+  top: 16px;
+  height: 50px;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.link {
+  color: #222222;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.link:hover {
+  color: #d81f3f;
+}
+
+.login {
+  position: absolute;
+  right: 40px;
+  top: 19px;
+  padding: 6px 18px;
+  border: 2px solid #d81f3f;
+  border-radius: 4px;
+  color: #d81f3f;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.login:hover {
+  background-color: #d81f3f;
+  color: #ffffff;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 60px;
+  padding: 60px 40px;
+}
+
+.content {
+  max-width: 450px;
+}
+
+.lead {
+  font-size: 19px;
+  margin-bottom: 16px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #d81f3f;
+  color: #ffffff;
+  padding: 8px 26px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.emblem {
+  width: 280px;
+  height: 280px;
+  object-fit: contain;
+}
+
+.menu {
+  background-color: #e7d2a6;
+  padding: 60px 40px;
+}
+
+.wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.title {
+  display: inline-block;
+  font-family: 'Shippori Mincho', serif;
+  font-weight: 600;
+  font-size: 28px;
+  padding-bottom: 8px;
+  border-bottom: 4px solid #e3cba3;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  min-width: 250px;
+  background-color: #fbf8f2;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.name {
+  padding: 16px 16px 0 16px;
+  text-align: center;
+  font-family: 'Shippori Mincho', serif;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.desc {
+  padding: 8px 16px 20px 16px;
+  text-align: center;
+  font-size: 17px;
+}
+
+.action {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.portrait {
+  width: 240px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.bio {
+  flex: 1;
+  min-width: 260px;
+}
+
+.story {
+  font-size: 19px;
+  margin-bottom: 16px;
+}
+
+.footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.brand {
+  font-family: 'Shippori Mincho', serif;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.note {
+  font-size: 16px;
+  color: #aaaaaa;
+  margin-top: 8px;
+}
